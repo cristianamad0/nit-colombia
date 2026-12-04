@@ -1,0 +1,19 @@
+# nit-colombia
+
+> Java 17+ library, no dependencies. Check digit (DV, "dígito de verificación") of the Colombian NIT using the DIAN modulo-11 algorithm. Maven: `io.github.cristianamad0:nit-colombia:0.1.0`. Package `io.github.cristianamad0.nit`.
+
+## API (class `Nit`)
+
+- `Nit.checkDigit(String number)` → `int` 0-9; dots and spaces ignored; up to 15 digits; otherwise `IllegalArgumentException`.
+- `Nit.isValid(String)` → `boolean` for text with hyphen and DV: `800197268-4`, `800.197.268-4`. A bare number without hyphen is not valid.
+- `Nit.parse(String)` → `Nit`; throws with a clear message ("Wrong check digit: expected 4 but found 5").
+- `Nit.of(String number)` → `Nit` with computed DV; `Nit.format(number)` → `"800.197.268-4"`.
+- Instance: `number()`, `checkDigit()`, `toString()` (dots), `toPlainString()` (`800197268-4`).
+
+## Algorithm
+
+Weights from the rightmost digit: 3, 7, 13, 17, 19, 23, 29, 37, 41, 43, 47, 53, 59, 67, 71. `r = sum % 11`; DV = `r` if `r` is 0 or 1, else `11 - r`. A valid DV does not prove the NIT exists in the RUT.
+
+## Docs
+
+- [README](https://github.com/cristianamad0/nit-colombia/blob/main/README.md)
