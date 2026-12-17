@@ -1,6 +1,6 @@
 # nit-colombia
 
-[![CI](https://github.com/cristianamad0/nit-colombia/actions/workflows/ci.yml/badge.svg)](https://github.com/cristianamad0/nit-colombia/actions/workflows/ci.yml) [![Maven Central](https://img.shields.io/maven-central/v/io.github.cristianamad0/nit-colombia)](https://central.sonatype.com/artifact/io.github.cristianamad0/nit-colombia) [![Javadoc](https://www.javadoc.io/badge/io.github.cristianamad0/nit-colombia.svg)](https://www.javadoc.io/doc/io.github.cristianamad0/nit-colombia)
+[![CI](https://github.com/cristianamad0/nit-colombia/actions/workflows/ci.yml/badge.svg)](https://github.com/cristianamad0/nit-colombia/actions/workflows/ci.yml) [![Maven Central](https://img.shields.io/maven-central/v/io.github.cristianamad0/nit-colombia)](https://central.sonatype.com/artifact/io.github.cristianamad0/nit-colombia) [![Javadoc](https://www.javadoc.io/badge/io.github.cristianamad0/nit-colombia.svg)](https://www.javadoc.io/doc/io.github.cristianamad0/nit-colombia) [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18330/badge)](https://www.bestpractices.dev/projects/18330)
 
 Dígito de verificación (DV) del **NIT** colombiano para Java 17+, **sin dependencias**: calcularlo, validar un NIT escrito y darle formato.
 
@@ -43,6 +43,8 @@ Un DV correcto solo significa que el número está bien escrito, no que el NIT e
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/cristianamad0/nit-colombia/badge)](https://scorecard.dev/viewer/?uri=github.com/cristianamad0/nit-colombia)
 
 Cada semana y en cada cambio a `main`, [OpenSSF Scorecard](https://scorecard.dev) revisa las prácticas de seguridad del repositorio: permisos de los workflows, acciones fijadas, dependencias al día y política de seguridad, entre otras. El detalle queda en la pestaña *Security* de GitHub.
+
+Además, [CodeQL](https://codeql.github.com) revisa el código y los workflows en cada pull request, las acciones están fijadas por SHA y [SECURITY.md](SECURITY.md) explica cómo reportar una vulnerabilidad.
 
 ## Contribuir
 
